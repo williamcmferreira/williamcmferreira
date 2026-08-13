@@ -1,16 +1,14 @@
-## Hi there 👋
+# William Ferreira
 
-<!--
-**williamcmferreira/williamcmferreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Technical Product Owner, atuando na organização Biomtech.
 
-Here are some ideas to get you started:
+Esta conta é dedicada exclusivamente aos projetos e repositórios corporativos da Biomtech. Grande parte do trabalho aqui é privado, mas fico à disposição para conversar sobre arquitetura, boas práticas e as soluções que construímos.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Meu perfil pessoal, com projetos autorais e outras contribuições, está em [github.com/ferreirawill](https://github.com/ferreirawill).
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/mferreira-william](https://www.linkedin.com/in/mferreira-william/)
+- E-mail: [william.ferreira@biomtech.com.br](mailto:william.ferreira@biomtech.com.br)
+
+Obrigado pela visita.
