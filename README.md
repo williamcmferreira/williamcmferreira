@@ -1,14 +1,17 @@
-# William Ferreira
+<p align="center">
+  <a href="https://www.linkedin.com/in/mferreira-william/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-1B0047?style=for-the-badge&logo=linkedin&logoColor=A35CFF" /></a>
+  <a href="mailto:william.ferreira@biomtech.com.br"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-1B0047?style=for-the-badge&logo=gmail&logoColor=A35CFF" /></a>
+  <a href="https://github.com/ferreirawill"><img alt="Perfil pessoal no GitHub" src="https://img.shields.io/badge/Perfil_pessoal-A35CFF?style=for-the-badge&logo=github&logoColor=1B0047" /></a>
+</p>
 
-Technical Product Owner, atuando na organização Biomtech.
+---
 
-Esta conta é dedicada exclusivamente aos projetos e repositórios corporativos da Biomtech. Grande parte do trabalho aqui é privado, mas fico à disposição para conversar sobre arquitetura, boas práticas e as soluções que construímos.
+Olá!
+
+Sou Technical Product Owner na Biomtech, onde conecto necessidade de negócio e execução técnica — traduzindo desafios em soluções tecnológicas e buscando, em cada projeto, simplificar processos e ganhar tempo para o time.
+
+Este espaço reúne os projetos corporativos da Biomtech. Boa parte do trabalho é privada, mas compartilhar conhecimento faz parte de como gosto de trabalhar — fique à vontade para explorar o que está aberto aqui.
 
 Meu perfil pessoal, com projetos autorais e outras contribuições, está em [github.com/ferreirawill](https://github.com/ferreirawill).
 
-## Contato
 
-- LinkedIn: [linkedin.com/in/mferreira-william](https://www.linkedin.com/in/mferreira-william/)
-- E-mail: [william.ferreira@biomtech.com.br](mailto:william.ferreira@biomtech.com.br)
-
-Obrigado pela visita.
