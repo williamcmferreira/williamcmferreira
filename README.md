@@ -8,8 +8,6 @@
 
 # WILLIAM FERREIRA
 
-## Technical Product Owner — Biomtech
-
 Olá!
 
 Sou Technical Product Owner na Biomtech, onde conecto necessidade de negócio e execução técnica — traduzindo desafios em soluções tecnológicas e buscando, em cada projeto, simplificar processos e ganhar tempo para o time.
